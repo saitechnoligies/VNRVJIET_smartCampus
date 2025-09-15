@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VNR VJIET SMART CAMPUS</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/css/bootstrap.min.css" integrity="sha384-TX8t27EcRE3e/ihU7zmQxVncDAy5uIKz4rEkgIXeMed4M0jlfIDPvg6uqKI2xXr2" crossorigin="anonymous">
+    <link rel="stylesheet" href="./web.css">
+</head>
+
+<body>
+
+    <nav class="navbar navbar-expand-lg top-navbar">
+        <div class="container">
+            <!-- Left side logos -->
+            <div class="logo-container">
+                <img src="https://vnrvjietcsi.com/assets/vnr_logo-um4qrAXU.png" alt="VNR Logo" class="logo">
+                <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/a2beaff1-31d7-452b-8338-4119893cc219.png" alt="Smart Campus logo" class="logo-1">
+            </div>
+
+            <!-- Center title -->
+            <a class="navbar-brand mx-auto" href="#">
+                <div class="main-title">Smart Campus Living Lab</div>
+                <div class="sub-title">VNR VJIET</div>
+            </a>
+
+            <!-- Right side logos in two rows -->
+            <div class="right-logos">
+                <div class="logo-row">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/d/dc/Ministry_of_Science_and_Technology_India.svg" alt="Logo 1" class="right-logo">
+                    <img src="https://i0.wp.com/sjbit.edu.in/wp-content/uploads/2021/07/AICTE-Logo-250x250-1.png?ssl=1" alt="Logo 2" class="right-logo">
+                </div>
+                <div class="logo-row">
+                    <img src="https://e7.pngegg.com/pngimages/725/47/png-clipart-government-of-india-ministry-of-micro-small-and-medium-enterprises-small-business-india-text-logo.png" alt="Logo 3" class="right-logo">
+                    <img src="" alt="Logo 4" class="right-logo">
+                </div>
+            </div>
+
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+        </div>
+    </nav>
+
+    <nav class="navbar navbar-expand-lg nav-menu">
+        <div class="container">
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <!-- About Us Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="aboutDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        About Us
+                    </a>
+                        <div class="dropdown-menu" aria-labelledby="aboutDropdown">
+                            <a class="dropdown-item" href="" onclick="showOverview(); return false;">Overview</a>
+                            <!-- Team with submenu -->
+                            <div class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="#">Team</a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" href="#">Faculty</a>
+                                    <a class="dropdown-item" href="#">Student Contributors</a>
+                                    <a class="dropdown-item" href="#">Mentors</a>
+                                </div>
+                            </div>
+                            <a class="dropdown-item" href="#">Gallery</a>
+                            <a class="dropdown-item" href="#">Contact us</a>
+                        </div>
+                    </li>
+                    <!-- Research Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="researchDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Research
+                    </a>
+                        <div class="dropdown-menu" aria-labelledby="researchDropdown">
+                            <!-- Focus Areas with submenu -->
+                            <div class="dropdown-submenu">
+                                <a class="dropdown-item dropdown-toggle" href="#">Focus Areas</a>
+                                <div class="dropdown-menu">
+                                    <a class="dropdown-item" href="#">Air Quality</a>
+                                    <a class="dropdown-item" href="#">Water Supply and Quality</a>
+                                    <a class="dropdown-item" href="#">Weather Monitoring</a>
+                                    <a class="dropdown-item" href="#">Energy</a>
+                                    <a class="dropdown-item" href="#">Smart Spaces</a>
+                                    <a class="dropdown-item" href="#">Waste Management</a>
+                                </div>
+                            </div>
+                            <a class="dropdown-item" href="" onclick="showProjects(); return false;">Projects</a>
+                            <a class="dropdown-item" href="" onclick="showPublications(); return false;">Publications And Patents</a>
+                        </div>
+                    </li>
+                    <!-- Living Lab Dropdown -->
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" id="labDropdown" role="button" data-toggle="dropdown" aria-haspopup="true" aria-expanded="false">
+                        Living Lab
+                    </a>
+                        <div class="dropdown-menu" aria-labelledby="labDropdown">
+                            <a class="dropdown-item" href="#">Smart Campus</a>
+                            <a class="dropdown-item" href="#">Dashboard</a>
+                            <a class="dropdown-item" href="#">Campus Tour</a>
+                            <a class="dropdown-item" href="#">Datasets</a>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div id="main-content">
+        <!-- Carousel Section -->
+        <div id="mainCarousel" class="carousel slide" data-ride="carousel">
+            <ol class="carousel-indicators">
+                <li data-target="#mainCarousel" data-slide-to="0" class="active"></li>
+                <li data-target="#mainCarousel" data-slide-to="1"></li>
+                <li data-target="#mainCarousel" data-slide-to="2"></li>
+            </ol>
+            <div class="carousel-inner">
+                <div class="carousel-item active" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>VNR VJIET Smart Campus</h3>
+                        <p>Discover a forward-looking campus where innovative minds connect to solve real-world challenges, enhance sustainability, and foster smart solutions for education and campus life.</p>
+                        <button class="btn btn-primary">Explore Smart Campus</button>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background-image: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1352&q=80');">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>Innovation at VNR VJIET</h3>
+                        <p>Join our tech-driven campus community, where students, faculty, and industry partners collaborate on exciting projects in automation, sustainability, and digital transformation.</p>
+                        <button class="btn btn-primary">See Innovations</button>
+                    </div>
+                </div>
+                <div class="carousel-item" style="background-color: #181A20;">
+                    <div class="carousel-caption d-none d-md-block">
+                        <h3>Our Partners</h3>
+                        <p>
+                            Collaboration supported by:<br>
+                            <b>MEITY</b>, <b>Smart City Mission</b>, <b>Telangana Government</b> <br> Technology Partners: <b>EBTC</b>, <b>Amsterdam Innovation Arena</b>, <b>Campus IoT Providers</b> <br> Innovation Hub: <b>Idealabs FutureTech Ventures</b>
+                        </p>
+                        <button class="btn btn-primary">Meet Our Collaborators</button>
+                    </div>
+                </div>
+            </div>
+            <a class="carousel-control-prev" href="#mainCarousel" role="button" data-slide="prev">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                <span class="sr-only">Previous</span>
+            </a>
+            <a class="carousel-control-next" href="#mainCarousel" role="button" data-slide="next">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                <span class="sr-only">Next</span>
+            </a>
+        </div>
+
+        <!-- Cards Section -->
+        <section class="cards-section">
+            <div class="container">
+                <h2 class="section-title">Our Focus Areas</h2>
+                <div class="row">
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="card-icon">
+                                    <i class="fas fa-lightbulb"></i>
+                                </div>
+                                <h5 class="card-title">Smart Campus Initiatives</h5>
+                                <p class="card-text">Implementing IoT, automation, and sustainable solutions to enhance campus life, energy efficiency, and security at VNR VJIET.</p>
+                                <a href="#" class="read-more">Explore Initiatives <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="card-icon">
+                                    <i class="fas fa-rocket"></i>
+                                </div>
+                                <h5 class="card-title">Research & Innovation</h5>
+                                <p class="card-text">Encouraging faculty and student-driven projects in cutting-edge technologies, fostering entrepreneurship and real-world problem solving.</p>
+                                <a href="#" class="read-more">Discover Research <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-md-4 mb-4">
+                        <div class="card">
+                            <div class="card-body text-center">
+                                <div class="card-icon">
+                                    <i class="fas fa-chart-line"></i>
+                                </div>
+                                <h5 class="card-title">Dashboard</h5>
+                                <p class="card-text">Providing comprehensive monitoring and analytics tools to visualize and manage key smart campus metrics for better decision-making.</p>
+                                <a href="#" class="read-more">View Dashboard <i class="fas fa-arrow-right"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- Overview Section -->
+    <div id="overview-section" class="overview-container" style="display: none;">
+        <button type="button" class="btn btn-link" onclick="hideOverview()" style="padding-left:0;">
+            &larr; Back
+        </button>
+        <div class="overview-image-wrapper">
+            <img src="https://user-gen-media-assets.s3.amazonaws.com/gpt4o_images/aaf765b8-a2c1-4417-be4c-ea17275b06b3.png" alt="Smart Campus Overview" class="overview-image" />
+            <p class="overview-intro">
+                The Smart Campus Living Lab aims to advance its capabilities by developing a digital twin of the campus, establishing a secure data repository, and enabling innovative data access to open new avenues for research, management, and smart services.
+            </p>
+        </div>
+        <div class="overview-content">
+            <h2>Overview</h2>
+            <b>Digital Twin of Campus</b>
+            <ul>
+                <li>Creating a real-time, virtual replica of the physical campus that integrates data from various sensors and systems.</li>
+                <li>Enables simulation, monitoring, and predictive analysis of environmental, infrastructural, and operational aspects.</li>
+                <li>Facilitates proactive decision-making for resource optimization, emergency response, and sustainable development.</li>
+            </ul>
+            <b>Secure Data Repository</b>
+            <ul>
+                <li>Centralized, robust storage infrastructure to securely collect, manage, and archive vast amounts of heterogeneous data from the campus living lab.</li>
+                <li>Implements stringent data privacy, encryption, and access control measures to protect sensitive information.</li>
+                <li>Supports data integrity and compliance with regulatory standards.</li>
+            </ul>
+            <b>Data Access and New Avenues</b>
+            <ul>
+                <li>Provides controlled, scalable data access through APIs and platforms to researchers, developers, and campus stakeholders.</li>
+                <li>Encourages innovation by enabling data-driven applications, machine learning models, and smart services.</li>
+                <li>Opens opportunities for interdisciplinary research, collaboration, and commercialization of smart campus technologies.</li>
+            </ul>
+            <p>
+                Together, these elements manifest a comprehensive ecosystem that empowers the smart campus to become more efficient, resilient, and responsive while fostering an environment of innovation and sustainability.
+            </p>
+        </div>
+    </div>
+
+    <!-- Publications and Patents Section -->
+    <div id="publications-section" class="overview-container" style="display: none;">
+        <button type="button" class="btn btn-link" onclick="hidePublications()" style="padding-left:0;">
+            &larr; Back
+        </button>
+        <div class="container">
+            <header>
+                <h1>Publications & Patents</h1>
+                <p class="subtitle">Research Contributions by Faculty Members</p>
+            </header>
+
+            <div class="stats">
+                <div class="stat-box">
+                    <div class="stat-number">35+</div>
+                    <div class="stat-label">Publications</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">20+</div>
+                    <div class="stat-label">Patents</div>
+                </div>
+                <div class="stat-box">
+                    <div class="stat-number">15+</div>
+                    <div class="stat-label">Researchers</div>
+                </div>
+            </div>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search publications, patents, or researchers...">
+            </div>
+
+            <div class="filters">
+                <button class="filter-btn active">All</button>
+                <button class="filter-btn">Publications</button>
+                <button class="filter-btn">Patents</button>
+                <button class="filter-btn">High Impact</button>
+            </div>
+
+            <div class="section">
+                <h2><i class="fas fa-book-open"></i> Publications</h2>
+
+                <div class="faculty-member">
+                    <div class="faculty-name"><i class="fas fa-user-graduate"></i> Dr. Myneni Madhu Bala:</div>
+                    <ul class="publication-list">
+                        <li class="publication-item">
+                            <div class="authors">Padmaja, B, Moorthy, CH. V. K. N. S. N, Venkateswarulu, N, Bala, Myneni Madhu</div>
+                            <div class="title">Exploration of issues, challenges, and latest developments in autonomous cars</div>
+                            <div class="journal">Journal of Big Data, 10, 61 <span class="impact-factor">Impact factor: 10.85</span></div>
+                            <div class="doi">https://doi.org/10.1186/s40537-023-00701-y (SCIE & Scopus)</div>
+                        </li>
+                        <li class="publication-item">
+                            <div class="authors">Myneni Madhu Bala, Akkineni Harith, Sirivella Siva Abhishek et al.</div>
+                            <div class="title">Implementation of an adaptive E-learning platform with facial emotion recognition</div>
+                            <div class="journal">Microsystems Technologies <span class="impact-factor">Impact factor: 2.5</span></div>
+                            <div class="doi">https://doi.org/10.1007/s00542-023-05420-1 (SCIE & Scopus)</div>
+                        </li>
+                        <li class="publication-item">
+                            <div class="authors">Botlagunta M, Botlagunta Madhavi Devi, Myneni Madhu Bala et al.</div>
+                            <div class="title">Classification and diagnostic prediction of breast cancer metastasis on clinical data using machine learning algorithms</div>
+                            <div class="journal">Scientific Reports, 13, 485 <span class="impact-factor">Impact factor: 4.996</span></div>
+                            <div class="doi">https://doi.org/10.1038/s41598-023-27548-w (SCIE & Scopus)</div>
+                        </li>
+                        <li class="publication-item">
+                            <div class="authors">Myneni Madhu Bala, Vasundhara D N, Haritha Akkineni et al.</div>
+                            <div class="title">Design, development, and performance analysis of a cognitive assisting aid with multi-sensor fused navigation for visually impaired people</div>
+                            <div class="journal">Journal of Big Data 10, 21 <span class="impact-factor">Impact factor: 10.835</span></div>
+                            <div class="doi">https://doi.org/10.1186/s40537-023-00689-5 (SCIE & Scopus)</div>
+                        </li>
+                        <li class="publication-item">
+                            <div class="authors">K. Rajendra Prasad, Govardhan Reddy Kamatam, Madhu Bala Myneni, N. Ramanjaneya Reddy</div>
+                            <div class="title">A Novel Data Visualization Method for the Effective Assessment of Cluster Tendency Through the Dark Blocks Image Pattern Analysis</div>
+                            <div class="journal">Microprocessors and Microsystems, 104625 <span class="impact-factor">Impact factor: 3.03</span></div>
+                            <div class="doi">https://doi.org/10.1016/j.micpro.2022.104625 (SCIE & Scopus)</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="faculty-member">
+                    <div class="faculty-name"><i class="fas fa-user-graduate"></i> Dr. K. Ravikumar:</div>
+                    <ul class="publication-list">
+                        <li class="publication-item">
+                            <div class="authors">Verma Sugam, Parthiban P., Ravikumar K., Das I.C. and Das Ashutosh</div>
+                            <div class="title">Steady-state Assessment of Hydraulic Potential at Water Scarce regions of Agniyar River Basin, India using GMS-MODFLOW</div>
+                            <div class="journal">Disaster Advances, 16(5), 38-43 [Q4]</div>
+                            <div class="doi">https://doi.org/10.25303/1605da038043</div>
+                        </li>
+                        <li class="publication-item">
+                            <div class="authors">K. Ravichandra, K. Ravi kumar, N. Anil Kumar, D. Swetha</div>
+                            <div class="title">Design of Strategic Street Water Filters for Rocky Terrain Communities</div>
+                            <div class="journal">Industrial Engineering Journal, Vol. 26, Issue No. 3, 398-409</div>
+                            <div class="doi">https://www.iiie-india.com/IIIE/index.php</div>
+                        </li>
+                        <li class="publication-item">
+                            <div class="authors">K. Ravikumar, P. Eshwar Asish, N. Sindhu, M. Nithin Kumar, K. Mallishwari</div>
+                            <div class="title">Change Detection of Nallamala Forest, India using Sentinel-1 SAR Data, Supervised Classification and ANOVA</div>
+                            <div class="journal">Res Journal of Chemistry and Env. SCOPUS (Q4) (Accepted for publication)</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="faculty-member">
+                    <div class="faculty-name"><i class="fas fa-user-graduate"></i> Dr. D. Manju</div>
+                    <ul class="publication-list">
+                        <li class="publication-item">
+                            <div class="authors">Mrs. Manju D, Dr. Seetha M, Dr. Sammulal P</div>
+                            <div class="title">Early Action Prediction using 3DCNN with LSTM and Bidirectional LSTM</div>
+                            <div class="journal">Turkish Journal of Computer and Mathematics Education, Research Article Vol.12 No.6 (2021), 2275-2281</div>
+                            <div class="doi">https://doi.org/10.17762/turcomat.v12i6.4833</div>
+                        </li>
+                        <li class="publication-item">
+                            <div class="authors">Mrs. Manju D, Dr. Seetha M, Dr. Sammulal P</div>
+                            <div class="title">Performance Analysis of LSTM Based Deep Learning Models for Abnormal Action Prediction in Surveillance Videos</div>
+                            <div class="journal">Journal of Theoretical and Applied Information Technology, ISSN: 1992-8645, Volume.100.No 1, 15th January 2022, page no:209-219</div>
+                        </li>
+                        <!-- Additional publications for Dr. D. Manju would follow the same pattern -->
+                    </ul>
+                </div>
+
+                <!-- Additional faculty members would follow the same pattern -->
+
+            </div>
+
+            <div class="section">
+                <h2><i class="fas fa-certificate"></i> Patents</h2>
+
+                <div class="faculty-member">
+                    <div class="faculty-name"><i class="fas fa-user-graduate"></i> Dr. Myneni Madhu Bala:</div>
+                    <ul class="patent-list">
+                        <li class="patent-item">
+                            <div class="title">Expert Feedback System and Method to Enhance Services of Indian Railways</div>
+                            <div class="application-number">Application No. 201741019214</div>
+                            <div class="date">Filed on 11 July 2017, Published on 6 July 2018</div>
+                        </li>
+                        <li class="patent-item">
+                            <div class="title">IOT-based System and Method to Customize Game Which can be Played by Visually Impaired Persons</div>
+                            <div class="application-number">Patent Application No. 201841039871</div>
+                            <div class="date">Filed on 22 October 2018 and Published on 24 April 2020</div>
+                        </li>
+                        <li class="patent-item">
+                            <div class="title">Tiger tracking and classification system using deep learning and edge device integration</div>
+                            <div class="application-number">Application No: 202441092508</div>
+                            <div class="date">Published on: 30.05.2025</div>
+                        </li>
+                        <li class="patent-item">
+                            <div class="title">AI-Robotic Smart Trolley for LPG Cylinder Monitoring and Safeguarding from Leakage/Fire</div>
+                            <div class="application-number">Application No: 202541043016</div>
+                            <div class="date">Published on: 29.11.2024</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="faculty-member">
+                    <div class="faculty-name"><i class="fas fa-user-graduate"></i> Dr. K. Ravikumar:</div>
+                    <ul class="patent-list">
+                        <li class="patent-item">
+                            <div class="title">A Process of Preparing Activated De-oiled cakes of Karanja for treatment of Textile Wastewater</div>
+                            <div class="application-number">Application No. 201741009030</div>
+                            <div class="date">Granted on 27/06/2021</div>
+                        </li>
+                        <li class="patent-item">
+                            <div class="title">A Method of Treatment of Aqueous Dye Solutions using Bio-Waste Products such as raw De-oiled cake of Karanja and Jatropha</div>
+                            <div class="application-number">Application No. 201741041615</div>
+                            <div class="date">Granted on 7/11/2023</div>
+                        </li>
+                        <li class="patent-item">
+                            <div class="title">Multi-Layered Gravity Filter for Treatment of Rainfall Muddy Water</div>
+                            <div class="application-number">Application No. 202441010691</div>
+                            <div class="date">Published on 08/03/2024</div>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Additional faculty members  -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Projects Section -->
+    <div id="projects-section" class="projects-container">
+        <div class="container">
+            <a href="#" class="back-button" onclick="hideProjects(); return false;">
+                <i class="fas fa-arrow-left"></i> Back to Home
+            </a>
+
+            <h2 class="section-title">Funded Research Projects</h2>
+
+            <div class="project-filters">
+                <div class="btn-group btn-group-toggle" data-toggle="buttons">
+                    <label class="btn btn-outline-primary active">
+                        <input type="radio" name="statusFilter" id="allFilter" autocomplete="off" checked> All
+                    </label>
+                    <label class="btn btn-outline-primary">
+                        <input type="radio" name="statusFilter" id="completedFilter" autocomplete="off"> Completed
+                    </label>
+                    <label class="btn btn-outline-primary">
+                        <input type="radio" name="statusFilter" id="ongoingFilter" autocomplete="off"> Ongoing
+                    </label>
+                    <label class="btn btn-outline-primary">
+                        <input type="radio" name="statusFilter" id="submittedFilter" autocomplete="off"> Submitted
+                    </label>
+                    <label class="btn btn-outline-primary">
+                        <input type="radio" name="statusFilter" id="sanctionedFilter" autocomplete="off"> Sanctioned
+                    </label>
+                </div>
+            </div>
+
+            <div class="project-list">
+                <!-- Project 1 -->
+                <div class="project-card" data-status="completed">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Tech Mining: Anticipating Innovation Pathways Through Bibliometric Analysis for Sustainable Smart</h4>
+                        <div class="project-pi">Principal Investigator: Dr. Myneni Madhu Bala</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">Department of Science and Technology (DST)</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹25.64 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-completed">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="project-card" data-status="ongoing">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Development of a Smart Vision Eyewear Assistive Device for identification of Personal Products (luggage bag) in Public Places (Airports) for Impaired or Disabled Individuals</h4>
+                        <div class="project-pi">Principal Investigators: Dr. Myneni Madhu Bala, Dr. D Ramesh Reddy</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">Department of Science and Technology (DST)</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹41.12164 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">SEED/TIDE/2023/1155(G)</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-ongoing">On-going</span>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="project-card" data-status="completed">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Characterization and Utilization of Selected De-Oiled Cake as Adsorbents in Textile Wastewater Treatment</h4>
+                        <div class="project-pi">Principal Investigators: Dr. Ashutosh Das, Dr. K. Ravikumar</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">Department of Science and Technology (DST)</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹34.98 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-completed">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="project-card" data-status="completed">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Geophysical Investigation to find the Potential Ground Water Recharge Points in VNR VJIET Campus</h4>
+                        <div class="project-pi">Principal Investigator: Dr. K. Ravikumar</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">VNR VJIET</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹0.525 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-completed">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="project-card" data-status="completed">
+                    <div class="project-card-header">
+                        <h4 class="project-title">'Rain Water Harvesting Strategies' for Hill County, Nizampet, a Rocky Terrain Gated Community</h4>
+                        <div class="project-pi">Principal Investigators: Dr. K. Ravikumar, Dr. K. Sinivas</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">Awareness In Action, NGO body, Hyderabad</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹1.10 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-completed">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="project-card" data-status="ongoing">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Estimation and Tracking of Subsurface Groundwater Discharge (SGD) along coastal stretches of Andhra Pradesh and Tamil Nadu, based on understanding (and modelling) of the coastal aquifer hydrodynamics</h4>
+                        <div class="project-pi">Principal Investigators: Dr. Ashutosh Das, Dr. K. Ravikumar</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">RESPOND, ISRO</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹33.84 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-ongoing">On going</span>
+                    </div>
+                </div>
+
+                <!-- Project 7 -->
+                <div class="project-card" data-status="submitted">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Optimizing the Hospital Resources Management through BIM-GIS Integrated Digital Twin Technology</h4>
+                        <div class="project-pi">Principal Investigators: Dr. K. Ravikumar, Dr. Myneni Madhu Bala, Dr. D Ramesh Reddy, Dr B Murali Krishna, Dr. Seenu PZ, Dr. Madhavi A</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">NGP, DST</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹37.00 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-submitted">Submitted</span>
+                    </div>
+                </div>
+
+                <!-- Project 8 -->
+                <div class="project-card" data-status="completed">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Screening of Salt Tolerance in Plants using IoT and Machine Learning</h4>
+                        <div class="project-pi">Principal Investigators: Dr. D. Ramesh Reddy, Dr. Prakash Kodali</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">MSME 1.0</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹18.00 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-completed">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Project 9 -->
+                <div class="project-card" data-status="ongoing">
+                    <div class="project-card-header">
+                        <h4 class="project-title">IoT and Machine Learning based Precise Germination Prediction to Access the Quality of Grains for Different Crops</h4>
+                        <div class="project-pi">Principal Investigator: Dr. D. Ramesh Reddy</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">MSME 2.0</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹15.00 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-ongoing">Ongoing</span>
+                    </div>
+                </div>
+
+                <!-- Project 10 -->
+                <div class="project-card" data-status="sanctioned">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Design and Fabrication of an Automated System to Roll Towel Test for seed germination using the Internet of Things</h4>
+                        <div class="project-pi">Principal Investigators: Dr. D. Ramesh Reddy, G Sneha</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">MSME 3.0</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹15.00 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-sanctioned">Sanctioned</span>
+                    </div>
+                </div>
+
+                <!-- Project 11 -->
+                <div class="project-card" data-status="sanctioned">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Automatic Grain Drying and Packaging System with AI-Integrated Control and Monitoring</h4>
+                        <div class="project-pi">Principal Investigators: Dr. D. Ramesh Reddy, T Karthik Reddy</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">MSME 4.0</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹15.00 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-sanctioned">Sanctioned</span>
+                    </div>
+                </div>
+
+                <!-- Project 12 -->
+                <div class="project-card" data-status="completed">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Development of effective Wireless Sensor Network system for water quality and quantity monitoring (AquaSense)</h4>
+                        <div class="project-pi">Principal Investigators: Dr. D. Ramesh Reddy, Dr. S. Rajendra Prasad S, Dr. G. Ramesh Chandra, Dr. C. D. Naidu</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">ITRA-Aquasense (Meity)</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹51.20 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-completed">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Project 13 -->
+                <div class="project-card" data-status="completed">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Developing virtual tour for warangal heritage places</h4>
+                        <div class="project-pi">Principal Investigators: Dr. D. Ramesh Reddy, N.Lakshmi Kalyani, P. Radhika</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹10.00 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-completed">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Project 14 -->
+                <div class="project-card" data-status="completed">
+                    <div class="project-card-header">
+                        <h4 class="project-title">Mobile Image Position and Performance Acquisition system</h4>
+                        <div class="project-pi">Principal Investigator: Dr. D. Ramesh Reddy</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹18.00 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-completed">Completed</span>
+                    </div>
+                </div>
+
+                <!-- Project 15 -->
+                <div class="project-card" data-status="submitted">
+                    <div class="project-card-header">
+                        <h4 class="project-title">AI-Driven Chlorophyll Estimation Using Leaf Images Under Controlled Multi Spectral and Environmental Conditions</h4>
+                        <div class="project-pi">Principal Investigator: Dr. D. Ramesh Reddy</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">AICTE-RPS</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹41.48 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-submitted">Submitted</span>
+                    </div>
+                </div>
+
+                <!-- Project 16 -->
+                <div class="project-card" data-status="submitted">
+                    <div class="project-card-header">
+                        <h4 class="project-title">AI-Powered IoT and Digital Twin Framework for Sustainable Brick Manufacturing from Vitrified Tiles Sludge</h4>
+                        <div class="project-pi">Principal Investigator: Dr. D. Ramesh Reddy</div>
+                    </div>
+                    <div class="project-card-body">
+                        <div class="project-details">
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Funding Agency:</span>
+                                <span class="project-detail-value">DST-Waste Managment</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Cost:</span>
+                                <span class="project-detail-value">₹48.53 Lakhs</span>
+                            </div>
+                            <div class="project-detail-item">
+                                <span class="project-detail-label">Sanction Order No.:</span>
+                                <span class="project-detail-value">Not specified</span>
+                            </div>
+                        </div>
+                        <span class="project-status status-submitted">Submitted</span>
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+
+
+                <!-- Footer -->
+                <footer>
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-md-4">
+                                <h5 class="footer-title">Smart City Living Lab</h5>
+                                <p>Transforming urban spaces through innovation, collaboration, and citizen engagement.</p>
+                                <div class="social-icons">
+                                    <a href="#"><i class="fab fa-facebook-f"></i></a>
+                                    <a href="#"><i class="fab fa-twitter"></i></a>
+                                    <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                                    <a href="#"><i class="fab fa-instagram"></i></a>
+                                </div>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="footer-title">Quick Links</h5>
+                                <ul class="footer-links">
+                                    <li><a href="#">About Us</a></li>
+                                    <li><a href="#">Research</a></li>
+                                    <li><a href="#">Living Lab</a></li>
+                                    <li><a href="#">Innovation</a></li>
+                                    <li><a href="#">Partners</a></li>
+                                </ul>
+                            </div>
+                            <div class="col-md-4">
+                                <h5 class="footer-title">Contact Us</h5>
+                                <ul class="footer-links">
+                                    <li><i class="fas fa-map-marker-alt"></i> VNR Vignana Jyothi Institute of Technology<br>Vignana Jyothi nagar,Pragathi Nagar, Nizampet(S.O),Hyderabad,500090,Telangana,India.</li>
+                                    <li><i class="fas fa-phone"></i> Phone:</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="copyright">
+                            <p>&copy; 2023 Smart City Living Lab. All Rights Reserved.</p>
+                        </div>
+                    </div>
+                </footer>
+
+                <script>
+                    function showOverview() {
+                        document.getElementById('overview-section').style.display = 'block';
+                        document.getElementById('main-content').style.display = 'none';
+                        document.getElementById('publications-section').style.display = 'none';
+                        document.getElementById('projects-section').style.display = 'none';
+                    }
+
+                    function hideOverview() {
+                        document.getElementById('overview-section').style.display = 'none';
+                        document.getElementById('main-content').style.display = 'block';
+                    }
+
+                    function showPublications() {
+                        document.getElementById('publications-section').style.display = 'block';
+                        document.getElementById('main-content').style.display = 'none';
+                        document.getElementById('overview-section').style.display = 'none';
+                        document.getElementById('projects-section').style.display = 'none';
+                    }
+
+                    function hidePublications() {
+                        document.getElementById('publications-section').style.display = 'none';
+                        document.getElementById('main-content').style.display = 'block';
+                    }
+
+                    function showProjects() {
+                        document.getElementById('projects-section').style.display = 'block';
+                        document.getElementById('main-content').style.display = 'none';
+                        document.getElementById('overview-section').style.display = 'none';
+                        document.getElementById('publications-section').style.display = 'none';
+                    }
+
+                    function hideProjects() {
+                        document.getElementById('projects-section').style.display = 'none';
+                        document.getElementById('main-content').style.display = 'block';
+                    }
+                </script>
+
+
+                <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+                <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.5.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-ho+j7jyWK8fNQe+A12Hb8AhRq26LrZ/JpcUGGOn+Y7RsweNrtN/tE3MoK7ZeZDyx" crossorigin="anonymous"></script>
+</body>
+
+</html>
